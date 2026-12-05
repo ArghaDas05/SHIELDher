@@ -1,0 +1,25 @@
+.env
+vendor/
+node_modules/
+__pycache__/
+*.log
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python compiled files
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
